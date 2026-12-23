@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6fb;
+  color: #1c2430;
+}
+.topo {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 32px 20px;
+}
+.etiqueta { margin: 0; opacity: .9; }
+.topo h1 { margin: 8px 0 4px; font-size: 42px; }
+.barra {
+  max-width: 520px;
+  height: 14px;
+  margin: 18px auto 8px;
+  background: rgba(255,255,255,.28);
+  border-radius: 999px;
+  overflow: hidden;
+}
+#progresso {
+  height: 100%;
+  width: 0;
+  background: #22c55e;
+  border-radius: 999px;
+  transition: width .3s ease;
+}
+.container {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 16px 32px;
+  display: grid;
+  gap: 18px;
+}
+.cartao {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .08);
+}
+h2 { margin-top: 0; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 6px; font-weight: bold; }
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 16px;
+}
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 13px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.principal { background: #16a34a; color: white; }
+.botoes-rapidos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.botoes-rapidos button { background: #e0e7ff; color: #3730a3; }
+#editar-saldo { background: rgba(255,255,255,.18); color: white; }
+.resumo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.resumo span { display: block; color: #64748b; margin-bottom: 8px; }
+.resumo strong { font-size: 24px; }
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+.lista small { display: block; color: #64748b; margin-top: 3px; }
+.apagar { background: #fee2e2; color: #991b1b; padding: 8px 10px; }
+.vazio { color: #64748b; }
+@media (max-width: 620px) {
+  .resumo { grid-template-columns: 1fr; }
+  .topo h1 { font-size: 34px; }
+}

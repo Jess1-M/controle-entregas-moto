@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de entregas e da moto</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <p class="etiqueta">🏍️ Minha moto</p>
+    <h1 id="saldo-moto">R$ 11.700</h1>
+    <p id="parcelas-restantes">faltam cerca de 12 parcelas</p>
+    <div class="barra"><div id="progresso"></div></div>
+    <p id="porcentagem">0% quitado</p>
+    <button id="editar-saldo" type="button">Editar saldo inicial</button>
+  </header>
+
+  <main class="container">
+    <section class="cartao">
+      <h2>Registrar noite</h2>
+      <form id="form-noite">
+        <label>Data <input id="data-noite" type="date" required></label>
+        <label>Quanto você fez na noite (R$)
+          <input id="valor-noite" type="number" min="0" step="0.01" placeholder="Ex.: 80" required>
+        </label>
+        <div class="botoes-rapidos">
+          <button type="button" data-valor="80">R$ 80</button>
+          <button type="button" data-valor="120">R$ 120</button>
+          <button type="button" data-valor="140">R$ 140</button>
+        </div>
+        <label>Observação (opcional) <input id="obs-noite" type="text" placeholder="Ex.: noite boa"></label>
+        <button class="principal" type="submit">Salvar noite</button>
+      </form>
+    </section>
+
+    <section class="resumo">
+      <article class="cartao"><span>Ganho no mês</span><strong id="ganho-mes">R$ 0</strong></article>
+      <article class="cartao"><span>Noites registradas</span><strong id="noites-mes">0</strong></article>
+      <article class="cartao"><span>Média por noite</span><strong id="media-noite">R$ 0</strong></article>
+    </section>
+
+    <section class="cartao">
+      <h2>Registrar pagamento da moto</h2>
+      <form id="form-pagamento">
+        <label>Data <input id="data-pagamento" type="date" required></label>
+        <label>Valor pago (R$) <input id="valor-pagamento" type="number" min="0" step="0.01" placeholder="Ex.: 1000" required></label>
+        <label>Observação (opcional) <input id="obs-pagamento" type="text" placeholder="Ex.: parcela do mês"></label>
+        <button class="principal" type="submit">Salvar pagamento</button>
+      </form>
+    </section>
+
+    <section class="cartao">
+      <h2>Histórico de noites</h2>
+      <ul id="lista-noites" class="lista"></ul>
+    </section>
+
+    <section class="cartao">
+      <h2>Pagamentos da moto</h2>
+      <ul id="lista-pagamentos" class="lista"></ul>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
